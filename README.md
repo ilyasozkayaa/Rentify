@@ -2,7 +2,7 @@
 
 Rentify is a rental marketplace with a Vue web client and a .NET API. The current application supports account registration and sign-in, natural-language rental search, listing publication and admin review, listing images, and rental requests with a user's rental history.
 
-## Solution layout
+## SOLUTION LAYOUT
 
 The solution is [`Rentify.slnx`](Rentify.slnx):
 
@@ -15,7 +15,7 @@ The solution is [`Rentify.slnx`](Rentify.slnx):
 | [`RentifyUnitTests`](RentifyUnitTests/) | xUnit tests for application handlers, validation, and observability. |
 | [`RentifyWeb`](RentifyWeb/) | Vue 3, TypeScript, and Vite frontend. See the [frontend README](RentifyWeb/README.md) for its current API flows. |
 
-## Prerequisites
+## PREREQUISITES
 
 - .NET 10 SDK
 - Node.js 20.19 or newer and npm
@@ -23,7 +23,7 @@ The solution is [`Rentify.slnx`](Rentify.slnx):
 - An OpenAI API key for natural-language search
 - The .NET Entity Framework CLI (`dotnet-ef`) for database migrations
 
-## Run locally
+## RUN LOCALLY
 
 Run the following commands from the repository root.
 
@@ -82,7 +82,7 @@ npm run dev
 
 Vite proxies `/api` to `https://localhost:7246` by default. To override the frontend environment locally, copy `.env.example` to `.env.local` and set `VITE_API_PROXY_TARGET`. `VITE_API_BASE_URL` is normally left empty for local development so requests use the Vite proxy. Do not put credentials in frontend environment variables.
 
-## Configuration reference
+## CONFIGURATION REFERENCE
 
 | Setting | Purpose |
 | --- | --- |
@@ -100,7 +100,7 @@ The backend settings are in [`RentifyApi/appsettings.json`](RentifyApi/appsettin
 
 The API does not configure CORS. The local Vite proxy avoids a browser cross-origin request during development. A separately hosted frontend requires the API to allow its origin.
 
-## Current API flows
+## CURRENT API FLOWS
 
 The implemented frontend flows include:
 
@@ -113,7 +113,7 @@ The implemented frontend flows include:
 
 See [`RentifyWeb/README.md`](RentifyWeb/README.md) for additional behavior notes, including authorization and booking constraints.
 
-## Checks
+## CHECKS
 
 From the repository root, run backend tests with:
 
@@ -130,7 +130,7 @@ npm run lint
 npm run build
 ```
 
-## Stop local services
+## STOP LOCAL SERVICES
 
 From the repository root:
 
